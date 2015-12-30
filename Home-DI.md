@@ -1,4 +1,4 @@
-This fork contains improvements to the dependency injection system. The idea is to be able to inject a bean with `@Bean` without knowing at compile time the exact implementation class. This is usefull when working on library projects.
+This fork contains improvements to the dependency injection system. The idea is to be able to inject a bean with `@Bean` without knowing at compile time the exact implementation class. This is useful when working on library projects.
 
 
 Here is an example of how it works
@@ -48,7 +48,7 @@ public interface ClientCreator extends CreatorFacade.Creator {
 }
 ```
 
-Finally, register the creator with the `CreatorFacade.addCreator` static method. This can be donne easily with the `creators` field of the `@EApplication` annotation
+Finally, register the creator with the `CreatorFacade.addCreator` static method. This can be done easily with the `creators` field of the `@EApplication` annotation
 
 ```java
 @EApplication(creators = ClientCreator.class)
