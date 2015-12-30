@@ -31,7 +31,6 @@ First, implement the interface (or the abstract class)
 ```
 @EBean // if you want to use the ECreator, see below
 public class ClientBean implements SomeInterface {
-    
     @Override
     void doStuff() {
         // do complicated stuff
