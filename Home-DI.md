@@ -21,7 +21,6 @@ public class LibraryBean {
     SomeInterface injectedBean;
     
     // use injectedBean
-
 }
 ```
 
@@ -45,7 +44,6 @@ Second, create an implementation of the interface `org.androidannotations.api.Cr
 ```
 @ECreator // will create a ClientCreator_ class 
 public interface ClientCreator extends CreatorFacade.Creator {
-
     @Creates(ClientBean.class)
     SomeInterface getSomeInterface(Context context);
 }
